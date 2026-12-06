@@ -1,13 +1,11 @@
 # Stack-Based HTML Validator
 
-**C++ · CCOM 4005 · 2022 · University of Puerto Rico at Arecibo**
+**C++ · CCOM 4005 · University of Puerto Rico at Arecibo**
 
-Educational HTML tag validation using stack and set abstractions, file parsing, and checks for nested and self-closing tags. It is not a full HTML standards-compliant parser.
+Educational attempt at HTML tag validation using stack and set abstractions, file parsing, and checks for nested and self-closing tags.
 
-## Dependencies
+- [Source code](HTMLValidator.cpp)
 
-Requires course-provided `ArrayStack.h`, `StackADT.h`, `DynamicSet.h`, and `StaticSet.h`, plus the tag lists and test HTML files. These materials are not redistributed.
+## Status and dependencies
 
-## Status
-
-Historical undergraduate coursework. Source-code publication is pending; the implementation has not been comprehensively tested.
+Historical coursework, with comments and whitespace condensed for publication. The original implementation contains logic and compilation issues and is not a standards-compliant parser. Course-provided stack and set headers, tag lists, and test HTML files are not included. This is a source-code showcase rather than a standalone build.

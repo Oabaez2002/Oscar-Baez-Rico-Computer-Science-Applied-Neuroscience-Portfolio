@@ -1,13 +1,12 @@
 # Sorted Circular Doubly Linked List
 
-**C++ · CCOM 4005 · 2022 · University of Puerto Rico at Arecibo**
+**C++ · CCOM 4005 · University of Puerto Rico at Arecibo**
 
-Template-based circular doubly linked list operations using pointers, ordered insertion, and list traversal. The driver demonstrates list operations.
+Template-based circular doubly linked list coursework exploring pointers, ordered insertion, traversal, copying, and removal.
 
-## Dependencies
+- [List implementation](SortedCircularDLL.h)
+- [Demonstration driver](SortedCircularDLL.cpp)
 
-Requires the original course-provided `ListADT.h` interface, which is intentionally not redistributed.
+## Status and dependencies
 
-## Status
-
-Historical undergraduate coursework. Source-code publication is pending; the implementation has not been comprehensively tested.
+Historical coursework, with comments and whitespace condensed for publication. The original implementation has known defects, including initialization and memory-management issues, and has not been comprehensively tested. The course-provided ListADT.h interface is not included; this is a source-code showcase rather than a standalone build.
