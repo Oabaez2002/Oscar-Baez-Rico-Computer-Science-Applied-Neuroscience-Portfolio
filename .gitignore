@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.vs/
+bin/
+obj/
+*.exe
+*.o
+.env
