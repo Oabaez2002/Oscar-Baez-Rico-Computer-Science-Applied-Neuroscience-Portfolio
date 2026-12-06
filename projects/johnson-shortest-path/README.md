@@ -4,10 +4,13 @@
 
 All-pairs shortest paths on weighted directed graphs using Bellman–Ford reweighting and repeated Dijkstra searches. Includes a negative-cycle check.
 
-## Implementation notes
+## Source and usage
 
-The original program uses an adjacency list and an interactive-free sample graph input. The graph loader omits vertices that have no outgoing edges; such graphs can raise a `KeyError`.
+- [johnson.py](johnson.py)
+- Run `python johnson.py` in this directory with the included synthetic graph.
 
 ## Status
 
-Historical undergraduate coursework. Source-code publication is pending; the implementation has not been comprehensively tested.
+Historical undergraduate coursework. Original program logic retained; comments and blank lines condensed. Not comprehensively tested.
+
+**Known limitation:** the graph loader omits vertices that have no outgoing edges; such graphs can raise a `KeyError`. The included example has outgoing edges for every vertex.
