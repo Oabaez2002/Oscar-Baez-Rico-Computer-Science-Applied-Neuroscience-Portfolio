@@ -37,7 +37,7 @@ Selected coursework from my Computer Science degree, organized by technical focu
 
 ## Technical skills
 
-- **Programming and data:** Python, R, SQL, C++, C#, PHP, MATLAB
+- **Programming and data:** Python, R, SQL, C++, C#, PHP, MATLAB, BASIC
 - **Data analysis:** Pandas, NumPy, SciPy, Matplotlib, Microsoft Excel
 - **Software and databases:** GitHub, .NET, Flask, ASP.NET Core, MySQL, MariaDB, SQLite
 
