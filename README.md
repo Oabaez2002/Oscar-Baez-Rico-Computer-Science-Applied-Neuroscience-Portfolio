@@ -26,7 +26,7 @@ These five pull requests were merged between February and May 2025. VetCamp was 
 
 **Universidad del Sagrado Corazón | 2026**
 
-Selected graduate coursework in statistics, computational modeling, and cognitive neuroscience. See the [graduate project documentation and reproducible Python companion](projects/graduate-applied-neuroscience/).
+Selected graduate coursework in statistics, computational modeling, and cognitive neuroscience. Explore the [graduate project collection](projects/graduate-applied-neuroscience/), including [detailed analytical reports](projects/graduate-applied-neuroscience/analytical-reports.md), a [portable Bayesian analysis script](projects/graduate-applied-neuroscience/bayesian_analysis.py), and the [aggregate synthetic dataset](projects/graduate-applied-neuroscience/data/influenza_counts.csv).
 
 | Project | Tools and methods | Highlight |
 | --- | --- | --- |
