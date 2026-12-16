@@ -26,18 +26,18 @@ These five pull requests were merged between February and May 2025. VetCamp was 
 
 **Universidad del Sagrado Corazón | 2026**
 
-Selected graduate coursework in statistics, computational modeling, and cognitive neuroscience. Explore the [graduate project collection](projects/graduate-applied-neuroscience/), including [detailed analytical reports](projects/graduate-applied-neuroscience/analytical-reports.md), a [reproduction script](projects/graduate-applied-neuroscience/reproduce.py), a [portable Bayesian analysis script](projects/graduate-applied-neuroscience/bayesian_analysis.py), and the [aggregate synthetic dataset](projects/graduate-applied-neuroscience/data/influenza_counts.csv).
+Selected graduate coursework in statistics, computational modeling and cognitive neuroscience. Explore the [graduate project collection](projects/graduate-applied-neuroscience/) and the original reports, workbooks and Python code below.
 
-| Project | Tools and methods | Highlight |
+| Project | Tools and methods | Original files |
 | --- | --- | --- |
-| Bayesian influenza and vaccination analysis | Python, Pandas, Bayes' theorem | 300 synthetic records; conditional probability verified against contingency counts |
-| Neuronal response modeling | Excel, nonlinear least squares, sigmoid modeling | In-sample R² = 0.9961; RMSE = 2.23 percentage points |
-| Sleep and sustained attention | Excel, Pearson correlation, linear regression | 40 records; r = 0.9015 |
-| Visual reaction-time analysis | Excel, descriptive statistics, z-scores, Tukey IQR | 100 trials; normal-model and empirical probability comparison |
-| Cardiovascular statistical analysis | Excel, Welch's t-test, one-way ANOVA, confidence intervals | Comparison of mean arterial pressure and heart rate across groups |
-| Diagnostic-test evaluation | Excel, Bayes' theorem, sensitivity, specificity, predictive values | Compared diagnostic performance on 200 course-supplied records |
+| Bayesian influenza and vaccination analysis | Python, Pandas, Bayes' theorem | [Word report](projects/graduate-applied-neuroscience/originals/Bayesian_Analysis_San_Juan.docx) · [Excel workbook](projects/graduate-applied-neuroscience/originals/Puerto_Rico_Influenza_Vaccination_Bayes_Raw_Dataset.xlsx) · [Python script](projects/graduate-applied-neuroscience/originals/Bayesian.py) |
+| Neuronal response modeling | Excel, nonlinear least squares, sigmoid modeling | [Word report](projects/graduate-applied-neuroscience/originals/Ejercicio%20de%20Analisis%202.docx) · [Excel workbook](projects/graduate-applied-neuroscience/originals/Ejercicio_de_Analisis%202.xlsx) |
+| Sleep and sustained attention | Excel, Pearson correlation, linear regression | [Word report](projects/graduate-applied-neuroscience/originals/Ejercicio%20de%20Analisis%202.docx) · [Excel workbook](projects/graduate-applied-neuroscience/originals/Ejercicio_de_Analisis%202.xlsx) |
+| Visual reaction-time analysis | Excel, descriptive statistics, z-scores, Tukey IQR | [Word report](projects/graduate-applied-neuroscience/originals/Ejercicio%20de%20Analisis%202.docx) · [Excel workbook](projects/graduate-applied-neuroscience/originals/Ejercicio_de_Analisis%202.xlsx) |
+| Cardiovascular statistical analysis | Excel, Welch's t-test, one-way ANOVA, confidence intervals | [Word report](projects/graduate-applied-neuroscience/originals/Analisis%20Estadistico%20(Trabajo%20final).docx) · [Excel workbook](projects/graduate-applied-neuroscience/originals/Analisis%20Estadistico%20.xlsx) |
+| Diagnostic-test evaluation | Excel, sensitivity, specificity, predictive values, Bayes' theorem | [Word report](projects/graduate-applied-neuroscience/originals/Ejercicio%20de%20analisis.docx) · [Excel workbook](projects/graduate-applied-neuroscience/originals/Ejercicio%20de%20An%C3%A1lisis%20CFI-605_Datos.xlsx) |
 
-These are academic projects, not published research or clinical studies conducted by the author. The influenza data are synthetic educational records. The Python companion includes independently recalculated results and documents corrections to the original coursework.
+These are academic coursework projects. The influenza dataset is synthetic and intended for educational use, not clinical or population inference.
 
 ## Undergraduate projects
 
