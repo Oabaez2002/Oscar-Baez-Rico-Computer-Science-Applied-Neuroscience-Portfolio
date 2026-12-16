@@ -8,6 +8,7 @@ Selected graduate coursework by Oscar Báez Rico connecting statistical analysis
 
 - [Analytical reports](analytical-reports.md): research questions, methods, numerical results, limitations, and original source-file mapping.
 - [Bayesian analysis](bayesian_analysis.py): portable adaptation of the original NEU 610 Python script.
+- [Original Bayesian coursework source](originals/Bayesian.py): source text from the submitted Python file; retains its original machine-specific workbook path. Use the portable adaptation to reproduce the analysis.
 - [Influenza dataset (aggregate CSV)](data/influenza_counts.csv): verified counts from the 300 synthetic records, without individual identifiers or age categories.
 - [Reproduction script](reproduce.py): recalculates the six analyses.
 
