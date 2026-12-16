@@ -26,7 +26,7 @@ These five pull requests were merged between February and May 2025. VetCamp was 
 
 **Universidad del Sagrado Corazón | 2026**
 
-Selected graduate coursework in statistics, computational modeling, and cognitive neuroscience. Explore the [graduate project collection](projects/graduate-applied-neuroscience/), including [detailed analytical reports](projects/graduate-applied-neuroscience/analytical-reports.md), a [portable Bayesian analysis script](projects/graduate-applied-neuroscience/bayesian_analysis.py), and the [aggregate synthetic dataset](projects/graduate-applied-neuroscience/data/influenza_counts.csv).
+Selected graduate coursework in statistics, computational modeling, and cognitive neuroscience. Explore the [graduate project collection](projects/graduate-applied-neuroscience/), including [detailed analytical reports](projects/graduate-applied-neuroscience/analytical-reports.md), a [reproduction script](projects/graduate-applied-neuroscience/reproduce.py), a [portable Bayesian analysis script](projects/graduate-applied-neuroscience/bayesian_analysis.py), and the [aggregate synthetic dataset](projects/graduate-applied-neuroscience/data/influenza_counts.csv).
 
 | Project | Tools and methods | Highlight |
 | --- | --- | --- |
@@ -63,7 +63,8 @@ Selected coursework from my Computer Science degree, organized by technical focu
 
 - Master's degree in Applied Neuroscience — Universidad del Sagrado Corazón (in progress)
   - Relevant coursework: Statistics, Foundations of Computational Neuroscience, Neuroscience and Human Cognition
-- Bachelor of Computer Science — University of Puerto Rico at Arecibo (2025)
+- Bachelor of Computer Science — University of Puerto Rico at Arecibo (2025) | GPA: 3.39
+  - Relevant coursework: Introduction to Computer Systems, Computer Programming I and II, Data Structures, Computer Organization, Computers in Society, Logical Levels, Organization of Computer Languages, Operating Systems, Design and Analysis of Algorithms, Database Design, Artificial Intelligence, Software Engineering, Engineering Project, Precalculus I and II, Calculus I and II, Discrete Mathematics, Introduction to Probability and Statistics with Applications to Computer Science, Linear Algebra, Graph Theory, Foundations of Biology, University Physics I and II with Laboratories.
 
 ## Professional experience
 
