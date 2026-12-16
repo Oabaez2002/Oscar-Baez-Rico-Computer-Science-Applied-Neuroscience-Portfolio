@@ -4,6 +4,13 @@
 
 Selected graduate coursework by Oscar Báez Rico connecting statistical analysis, scientific computing and neuroscience. The original assignments used Microsoft Excel and Python/Pandas. The [Python companion](reproduce.py) is a newly prepared reproducibility aid using numerical inputs extracted from the original coursework; it is not presented as the original submitted script.
 
+## Portfolio materials
+
+- [Analytical reports](analytical-reports.md): research questions, methods, numerical results, limitations, and original source-file mapping.
+- [Bayesian analysis](bayesian_analysis.py): portable adaptation of the original NEU 610 Python script.
+- [Influenza dataset (aggregate CSV)](data/influenza_counts.csv): verified counts from the 300 synthetic records, without individual identifiers or age categories.
+- [Reproduction script](reproduce.py): recalculates the six analyses.
+
 ## Project summaries
 
 | Project | Methods | Selected results |
@@ -24,7 +31,9 @@ python -m pip install -r requirements.txt
 python reproduce.py
 ```
 
-Inputs are embedded in the script for portability. Influenza counts are aggregated from the original synthetic educational workbook (no person identifiers or age categories are included); diagnostic-test inputs are aggregate contingency counts. Reaction times, sleep/attention pairs, neuronal response pairs and cardiovascular group values come from the original worksheets.
+To run the dedicated Bayesian workflow, use `python bayesian_analysis.py`. It reads the bundled CSV by default. To use the original workbook, run `python bayesian_analysis.py --input /path/to/workbook.xlsx` (requires `openpyxl`). The original script's machine-specific file path has been removed.
+
+Inputs for the companion script are embedded for portability. Influenza counts are aggregated from the original synthetic educational workbook (no person identifiers or age categories are included); diagnostic-test inputs are aggregate contingency counts. Reaction times, sleep/attention pairs, neuronal response pairs and cardiovascular group values come from the original worksheets.
 
 ## Interpretation and limitations
 
