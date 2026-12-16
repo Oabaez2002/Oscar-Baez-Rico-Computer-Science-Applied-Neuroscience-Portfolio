@@ -22,6 +22,23 @@ VetCamp is a web-based application for managing a veterinary technology summer c
 
 These five pull requests were merged between February and May 2025. VetCamp was a collaborative capstone; the links identify pull requests I authored, rather than claiming sole ownership of the system or every change within them.
 
+## Graduate academic projects — Applied Neuroscience
+
+**Universidad del Sagrado Corazón | 2026**
+
+Selected graduate coursework in statistics, computational modeling, and cognitive neuroscience. See the [graduate project documentation and reproducible Python companion](projects/graduate-applied-neuroscience/).
+
+| Project | Tools and methods | Highlight |
+| --- | --- | --- |
+| Bayesian influenza and vaccination analysis | Python, Pandas, Bayes' theorem | 300 synthetic records; conditional probability verified against contingency counts |
+| Neuronal response modeling | Excel, nonlinear least squares, sigmoid modeling | In-sample R² = 0.9961; RMSE = 2.23 percentage points |
+| Sleep and sustained attention | Excel, Pearson correlation, linear regression | 40 records; r = 0.9015 |
+| Visual reaction-time analysis | Excel, descriptive statistics, z-scores, Tukey IQR | 100 trials; normal-model and empirical probability comparison |
+| Cardiovascular statistical analysis | Excel, Welch's t-test, one-way ANOVA, confidence intervals | Comparison of mean arterial pressure and heart rate across groups |
+| Diagnostic-test evaluation | Excel, Bayes' theorem, sensitivity, specificity, predictive values | Compared diagnostic performance on 200 course-supplied records |
+
+These are academic projects, not published research or clinical studies conducted by the author. The influenza data are synthetic educational records. The Python companion includes independently recalculated results and documents corrections to the original coursework.
+
 ## Undergraduate projects
 
 Selected coursework from my Computer Science degree, organized by technical focus.
@@ -39,11 +56,13 @@ Selected coursework from my Computer Science degree, organized by technical focu
 
 - **Programming and data:** Python, R, SQL, C++, C#, PHP, MATLAB, BASIC
 - **Data analysis:** Pandas, NumPy, SciPy, Matplotlib, Microsoft Excel
+- **Statistical methods:** Bayesian probability, exploratory data analysis, regression, nonlinear least squares, hypothesis testing, ANOVA, model-fit evaluation
 - **Software and databases:** GitHub, .NET, Flask, ASP.NET Core, MySQL, MariaDB, SQLite
 
 ## Education
 
 - Master's degree in Applied Neuroscience — Universidad del Sagrado Corazón (in progress)
+  - Relevant coursework: Statistics, Foundations of Computational Neuroscience, Neuroscience and Human Cognition
 - Bachelor of Computer Science — University of Puerto Rico at Arecibo (2025)
 
 ## Professional experience
